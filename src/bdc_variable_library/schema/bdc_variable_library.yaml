@@ -203,7 +203,21 @@ classes:
       wall-mounted stadiometer
     instantiates:
       - AdultHumanBodyHeightRecord001
-  
+
+  ChildHeight001:
+    is_a: CompoundVariable
+    description: >-
+      Height variable with metadata for children, measured in cm
+    instantiates:
+      - ChildHumanBodyHeightRecord001
+
+  ChildHeight002:
+    is_a: CompoundVariable
+    description: >-
+      Height variable with metadata for children, measured in inches
+    instantiates:
+      - ChildHumanBodyHeightRecord002
+
   IntegratedHeight001:
     is_a: IntegratedVariable
     description: >-
