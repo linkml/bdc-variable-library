@@ -25,6 +25,26 @@
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyHeightRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyHeightRecord001/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyHeightRecord002/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyHeightRecord003/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyHeightRecord004/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
          <loc>https://linkml.github.io/bdc-variable-library/elements/AdultHumanBodyWeightQuantity/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
@@ -178,6 +198,18 @@
     </url>
     <url>
          <loc>https://linkml.github.io/bdc-variable-library/elements/ChildHeight002/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/ChildHumanBodyHeightRecord/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/ChildHumanBodyHeightRecord001/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://linkml.github.io/bdc-variable-library/elements/ChildHumanBodyHeightRecord002/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>
@@ -1182,22 +1214,6 @@
     </url>
     <url>
          <loc>https://linkml.github.io/bdc-variable-library/elements/HumanBodyHeightRecord/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://linkml.github.io/bdc-variable-library/elements/HumanBodyHeightRecord001/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://linkml.github.io/bdc-variable-library/elements/HumanBodyHeightRecord002/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://linkml.github.io/bdc-variable-library/elements/HumanBodyHeightRecord003/</loc>
-         <lastmod>2026-11-30</lastmod>
-    </url>
-    <url>
-         <loc>https://linkml.github.io/bdc-variable-library/elements/HumanBodyHeightRecord004/</loc>
          <lastmod>2026-11-30</lastmod>
     </url>
     <url>

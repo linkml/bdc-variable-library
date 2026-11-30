@@ -7,7 +7,7 @@ id: https://w3id.org/linkml/bdc-variable-library
 imports:
 - linkml:types
 - https://raw.githubusercontent.com/linkml/linkml-microschema-profile/v0.3.0/src/linkml_microschema_profile/schema/linkml_microschema_profile
-- https://raw.githubusercontent.com/linkml/clinical-microschemas/v0.0.8/src/clinical_microschemas/schema/clinical_microschemas
+- https://raw.githubusercontent.com/linkml/clinical-microschemas/v0.0.9/src/clinical_microschemas/schema/clinical_microschemas
 license: BSD-3-Clause
 prefixes:
   bdc_variable_library:
@@ -3139,154 +3139,152 @@ slots:
     required: true
     inlined: true
     inlined_as_list: true
-  HumanBodyHeightRecord001_unit:
-    name: HumanBodyHeightRecord001_unit
+  AdultHumanBodyHeightRecord_age_at_measurement:
+    name: AdultHumanBodyHeightRecord_age_at_measurement
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/age_at_measurement
+    description: Age of the subject at the time of measurement
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    is_a: ClinicalMeasurementRecord_age_at_measurement
+    domain: AdultHumanBodyHeightRecord
+    slot_uri: cms:age_at_measurement
+    alias: age_at_measurement
+    owner: AdultHumanBodyHeightRecord
+    domain_of:
+    - AdultHumanBodyHeightRecord
+    is_usage_slot: true
+    usage_slot_name: age_at_measurement
+    range: Quantity
+    required: true
+    inlined: true
+    inlined_as_list: true
+    minimum_value: 18
+  AdultHumanBodyHeightRecord001_unit:
+    name: AdultHumanBodyHeightRecord001_unit
     definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
     description: A unit from UCUM
     from_schema: https://w3id.org/linkml/clinical-microschemas
     mappings:
     - bdchm:unit
     is_a: unit
-    domain: HumanBodyHeightRecord001
+    domain: AdultHumanBodyHeightRecord001
     slot_uri: bdchm:unit
     alias: unit
-    owner: HumanBodyHeightRecord001
+    owner: AdultHumanBodyHeightRecord001
     domain_of:
-    - HumanBodyHeightRecord001
+    - AdultHumanBodyHeightRecord001
     is_usage_slot: true
     usage_slot_name: unit
     range: string
     equals_string: cm
-  HumanBodyHeightRecord001_age_at_measurement:
-    name: HumanBodyHeightRecord001_age_at_measurement
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/age_at_measurement
-    description: Age of the subject at the time of measurement
-    from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: ClinicalMeasurementRecord_age_at_measurement
-    domain: HumanBodyHeightRecord001
-    slot_uri: cms:age_at_measurement
-    alias: age_at_measurement
-    owner: HumanBodyHeightRecord001
-    domain_of:
-    - HumanBodyHeightRecord001
-    is_usage_slot: true
-    usage_slot_name: age_at_measurement
-    range: Quantity
-    required: true
-    inlined: true
-    inlined_as_list: true
-    minimum_value: 18
-  HumanBodyHeightRecord002_unit:
-    name: HumanBodyHeightRecord002_unit
+  AdultHumanBodyHeightRecord002_unit:
+    name: AdultHumanBodyHeightRecord002_unit
     definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
     description: A unit from UCUM
     from_schema: https://w3id.org/linkml/clinical-microschemas
     mappings:
     - bdchm:unit
     is_a: unit
-    domain: HumanBodyHeightRecord002
+    domain: AdultHumanBodyHeightRecord002
     slot_uri: bdchm:unit
     alias: unit
-    owner: HumanBodyHeightRecord002
+    owner: AdultHumanBodyHeightRecord002
     domain_of:
-    - HumanBodyHeightRecord002
+    - AdultHumanBodyHeightRecord002
     is_usage_slot: true
     usage_slot_name: unit
     range: string
     equals_string: '[in_i]'
-  HumanBodyHeightRecord002_age_at_measurement:
-    name: HumanBodyHeightRecord002_age_at_measurement
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/age_at_measurement
-    description: Age of the subject at the time of measurement
-    from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: ClinicalMeasurementRecord_age_at_measurement
-    domain: HumanBodyHeightRecord002
-    slot_uri: cms:age_at_measurement
-    alias: age_at_measurement
-    owner: HumanBodyHeightRecord002
-    domain_of:
-    - HumanBodyHeightRecord002
-    is_usage_slot: true
-    usage_slot_name: age_at_measurement
-    range: Quantity
-    required: true
-    inlined: true
-    inlined_as_list: true
-    minimum_value: 18
-  HumanBodyHeightRecord003_unit:
-    name: HumanBodyHeightRecord003_unit
+  AdultHumanBodyHeightRecord003_unit:
+    name: AdultHumanBodyHeightRecord003_unit
     definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
     description: A unit from UCUM
     from_schema: https://w3id.org/linkml/clinical-microschemas
     mappings:
     - bdchm:unit
     is_a: unit
-    domain: HumanBodyHeightRecord003
+    domain: AdultHumanBodyHeightRecord003
     slot_uri: bdchm:unit
     alias: unit
-    owner: HumanBodyHeightRecord003
+    owner: AdultHumanBodyHeightRecord003
     domain_of:
-    - HumanBodyHeightRecord003
+    - AdultHumanBodyHeightRecord003
     is_usage_slot: true
     usage_slot_name: unit
     range: string
     equals_string: '[ft_i]'
-  HumanBodyHeightRecord003_age_at_measurement:
-    name: HumanBodyHeightRecord003_age_at_measurement
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/age_at_measurement
-    description: Age of the subject at the time of measurement
-    from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: ClinicalMeasurementRecord_age_at_measurement
-    domain: HumanBodyHeightRecord003
-    slot_uri: cms:age_at_measurement
-    alias: age_at_measurement
-    owner: HumanBodyHeightRecord003
-    domain_of:
-    - HumanBodyHeightRecord003
-    is_usage_slot: true
-    usage_slot_name: age_at_measurement
-    range: Quantity
-    required: true
-    inlined: true
-    inlined_as_list: true
-    minimum_value: 18
-  HumanBodyHeightRecord004_unit:
-    name: HumanBodyHeightRecord004_unit
+  AdultHumanBodyHeightRecord004_unit:
+    name: AdultHumanBodyHeightRecord004_unit
     definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
     description: A unit from UCUM
     from_schema: https://w3id.org/linkml/clinical-microschemas
     mappings:
     - bdchm:unit
     is_a: unit
-    domain: HumanBodyHeightRecord004
+    domain: AdultHumanBodyHeightRecord004
     slot_uri: bdchm:unit
     alias: unit
-    owner: HumanBodyHeightRecord004
+    owner: AdultHumanBodyHeightRecord004
     domain_of:
-    - HumanBodyHeightRecord004
+    - AdultHumanBodyHeightRecord004
     is_usage_slot: true
     usage_slot_name: unit
     range: string
     equals_string: m
-  HumanBodyHeightRecord004_age_at_measurement:
-    name: HumanBodyHeightRecord004_age_at_measurement
+  ChildHumanBodyHeightRecord_age_at_measurement:
+    name: ChildHumanBodyHeightRecord_age_at_measurement
     definition_uri: https://w3id.org/linkml/clinical-microschemas/age_at_measurement
     description: Age of the subject at the time of measurement
     from_schema: https://w3id.org/linkml/clinical-microschemas
     is_a: ClinicalMeasurementRecord_age_at_measurement
-    domain: HumanBodyHeightRecord004
+    domain: ChildHumanBodyHeightRecord
     slot_uri: cms:age_at_measurement
     alias: age_at_measurement
-    owner: HumanBodyHeightRecord004
+    owner: ChildHumanBodyHeightRecord
     domain_of:
-    - HumanBodyHeightRecord004
+    - ChildHumanBodyHeightRecord
     is_usage_slot: true
     usage_slot_name: age_at_measurement
     range: Quantity
     required: true
     inlined: true
     inlined_as_list: true
-    minimum_value: 18
+    maximum_value: 18
+  ChildHumanBodyHeightRecord001_unit:
+    name: ChildHumanBodyHeightRecord001_unit
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
+    description: A unit from UCUM
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    mappings:
+    - bdchm:unit
+    is_a: unit
+    domain: ChildHumanBodyHeightRecord001
+    slot_uri: bdchm:unit
+    alias: unit
+    owner: ChildHumanBodyHeightRecord001
+    domain_of:
+    - ChildHumanBodyHeightRecord001
+    is_usage_slot: true
+    usage_slot_name: unit
+    range: string
+    equals_string: cm
+  ChildHumanBodyHeightRecord002_unit:
+    name: ChildHumanBodyHeightRecord002_unit
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/unit
+    description: A unit from UCUM
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    mappings:
+    - bdchm:unit
+    is_a: unit
+    domain: ChildHumanBodyHeightRecord002
+    slot_uri: bdchm:unit
+    alias: unit
+    owner: ChildHumanBodyHeightRecord002
+    domain_of:
+    - ChildHumanBodyHeightRecord002
+    is_usage_slot: true
+    usage_slot_name: unit
+    range: string
+    equals_string: '[in_i]'
   HumanBodyWeightRecord_measurement_value:
     name: HumanBodyWeightRecord_measurement_value
     definition_uri: https://w3id.org/linkml/clinical-microschemas/measurement_value
@@ -15216,13 +15214,42 @@ classes:
             name: instrument
             none_of:
             - equals_string: infantometer
-  HumanBodyHeightRecord001:
-    name: HumanBodyHeightRecord001
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanBodyHeightRecord001
-    description: Measurement of linear distance of a standing human body (adult) from
-      the bottom of a flat foot to the top-most point of the head measured in centimeters
+  AdultHumanBodyHeightRecord:
+    name: AdultHumanBodyHeightRecord
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/AdultHumanBodyHeightRecord
+    description: Measurement of linear distance of a human body (adult) from the bottom
+      of a flat foot to the top-most point of the head
     from_schema: https://w3id.org/linkml/clinical-microschemas
     is_a: HumanBodyHeightRecord
+    slots:
+    - ClinicalMeasurementRecord_subject_identifier
+    - ClinicalMeasurementRecord_measurement_type
+    - unit
+    - method
+    - instrument
+    - reagent_kit
+    - calculated_from
+    - body_location
+    - body_position
+    - context
+    - collected_by
+    - data_type
+    - study_site
+    - absolute_time
+    - HumanBodyHeightRecord_measurement_value
+    - AdultHumanBodyHeightRecord_age_at_measurement
+    slot_usage:
+      age_at_measurement:
+        name: age_at_measurement
+        minimum_value: 18
+    class_uri: cms:AdultHumanBodyHeightRecord
+  AdultHumanBodyHeightRecord001:
+    name: AdultHumanBodyHeightRecord001
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/AdultHumanBodyHeightRecord001
+    description: Measurement of linear distance of a human body (adult) from the bottom
+      of a flat foot to the top-most point of the head measured in centimeters
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    is_a: AdultHumanBodyHeightRecord
     slots:
     - ClinicalMeasurementRecord_subject_identifier
     - ClinicalMeasurementRecord_measurement_type
@@ -15238,23 +15265,20 @@ classes:
     - study_site
     - absolute_time
     - HumanBodyHeightRecord_measurement_value
-    - HumanBodyHeightRecord001_unit
-    - HumanBodyHeightRecord001_age_at_measurement
+    - AdultHumanBodyHeightRecord_age_at_measurement
+    - AdultHumanBodyHeightRecord001_unit
     slot_usage:
       unit:
         name: unit
         equals_string: cm
-      age_at_measurement:
-        name: age_at_measurement
-        minimum_value: 18
-    class_uri: cms:HumanBodyHeightRecord001
-  HumanBodyHeightRecord002:
-    name: HumanBodyHeightRecord002
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanBodyHeightRecord002
-    description: Measurement of linear distance of a standing human body (adult) from
-      the bottom of a flat foot to the top-most point of the head measured in inches
+    class_uri: cms:AdultHumanBodyHeightRecord001
+  AdultHumanBodyHeightRecord002:
+    name: AdultHumanBodyHeightRecord002
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/AdultHumanBodyHeightRecord002
+    description: Measurement of linear distance of a human body (adult) from the bottom
+      of a flat foot to the top-most point of the head measured in inches
     from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: HumanBodyHeightRecord
+    is_a: AdultHumanBodyHeightRecord
     slots:
     - ClinicalMeasurementRecord_subject_identifier
     - ClinicalMeasurementRecord_measurement_type
@@ -15270,23 +15294,20 @@ classes:
     - study_site
     - absolute_time
     - HumanBodyHeightRecord_measurement_value
-    - HumanBodyHeightRecord002_unit
-    - HumanBodyHeightRecord002_age_at_measurement
+    - AdultHumanBodyHeightRecord_age_at_measurement
+    - AdultHumanBodyHeightRecord002_unit
     slot_usage:
       unit:
         name: unit
         equals_string: '[in_i]'
-      age_at_measurement:
-        name: age_at_measurement
-        minimum_value: 18
-    class_uri: cms:HumanBodyHeightRecord002
-  HumanBodyHeightRecord003:
-    name: HumanBodyHeightRecord003
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanBodyHeightRecord003
-    description: Measurement of linear distance of a standing human body (adult) from
-      the bottom of a flat foot to the top-most point of the head measured in feet
+    class_uri: cms:AdultHumanBodyHeightRecord002
+  AdultHumanBodyHeightRecord003:
+    name: AdultHumanBodyHeightRecord003
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/AdultHumanBodyHeightRecord003
+    description: Measurement of linear distance of a human body (adult) from the bottom
+      of a flat foot to the top-most point of the head measured in feet
     from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: HumanBodyHeightRecord
+    is_a: AdultHumanBodyHeightRecord
     slots:
     - ClinicalMeasurementRecord_subject_identifier
     - ClinicalMeasurementRecord_measurement_type
@@ -15302,23 +15323,20 @@ classes:
     - study_site
     - absolute_time
     - HumanBodyHeightRecord_measurement_value
-    - HumanBodyHeightRecord003_unit
-    - HumanBodyHeightRecord003_age_at_measurement
+    - AdultHumanBodyHeightRecord_age_at_measurement
+    - AdultHumanBodyHeightRecord003_unit
     slot_usage:
       unit:
         name: unit
         equals_string: '[ft_i]'
-      age_at_measurement:
-        name: age_at_measurement
-        minimum_value: 18
-    class_uri: cms:HumanBodyHeightRecord003
-  HumanBodyHeightRecord004:
-    name: HumanBodyHeightRecord004
-    definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanBodyHeightRecord004
-    description: Measurement of linear distance of a standing human body (adult) from
-      the bottom of a flat foot to the top-most point of the head measured in meters
+    class_uri: cms:AdultHumanBodyHeightRecord003
+  AdultHumanBodyHeightRecord004:
+    name: AdultHumanBodyHeightRecord004
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/AdultHumanBodyHeightRecord004
+    description: Measurement of linear distance of a human body (adult) from the bottom
+      of a flat foot to the top-most point of the head measured in meters
     from_schema: https://w3id.org/linkml/clinical-microschemas
-    is_a: HumanBodyHeightRecord
+    is_a: AdultHumanBodyHeightRecord
     slots:
     - ClinicalMeasurementRecord_subject_identifier
     - ClinicalMeasurementRecord_measurement_type
@@ -15334,16 +15352,100 @@ classes:
     - study_site
     - absolute_time
     - HumanBodyHeightRecord_measurement_value
-    - HumanBodyHeightRecord004_unit
-    - HumanBodyHeightRecord004_age_at_measurement
+    - AdultHumanBodyHeightRecord_age_at_measurement
+    - AdultHumanBodyHeightRecord004_unit
     slot_usage:
       unit:
         name: unit
         equals_string: m
+    class_uri: cms:AdultHumanBodyHeightRecord004
+  ChildHumanBodyHeightRecord:
+    name: ChildHumanBodyHeightRecord
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/ChildHumanBodyHeightRecord
+    description: Measurement of linear distance of a human body (child) from the bottom
+      of a flat foot to the top-most point of the head
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    is_a: HumanBodyHeightRecord
+    slots:
+    - ClinicalMeasurementRecord_subject_identifier
+    - ClinicalMeasurementRecord_measurement_type
+    - unit
+    - method
+    - instrument
+    - reagent_kit
+    - calculated_from
+    - body_location
+    - body_position
+    - context
+    - collected_by
+    - data_type
+    - study_site
+    - absolute_time
+    - HumanBodyHeightRecord_measurement_value
+    - ChildHumanBodyHeightRecord_age_at_measurement
+    slot_usage:
       age_at_measurement:
         name: age_at_measurement
-        minimum_value: 18
-    class_uri: cms:HumanBodyHeightRecord004
+        maximum_value: 18
+    class_uri: cms:ChildHumanBodyHeightRecord
+  ChildHumanBodyHeightRecord001:
+    name: ChildHumanBodyHeightRecord001
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/ChildHumanBodyHeightRecord001
+    description: Measurement of linear distance of a human body (child) from the bottom
+      of a flat foot to the top-most point of the head measured in centimeters
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    is_a: ChildHumanBodyHeightRecord
+    slots:
+    - ClinicalMeasurementRecord_subject_identifier
+    - ClinicalMeasurementRecord_measurement_type
+    - method
+    - instrument
+    - reagent_kit
+    - calculated_from
+    - body_location
+    - body_position
+    - context
+    - collected_by
+    - data_type
+    - study_site
+    - absolute_time
+    - HumanBodyHeightRecord_measurement_value
+    - ChildHumanBodyHeightRecord_age_at_measurement
+    - ChildHumanBodyHeightRecord001_unit
+    slot_usage:
+      unit:
+        name: unit
+        equals_string: cm
+    class_uri: cms:ChildHumanBodyHeightRecord001
+  ChildHumanBodyHeightRecord002:
+    name: ChildHumanBodyHeightRecord002
+    definition_uri: https://w3id.org/linkml/clinical-microschemas/ChildHumanBodyHeightRecord002
+    description: Measurement of linear distance of a human body (child) from the bottom
+      of a flat foot to the top-most point of the head measured in inches
+    from_schema: https://w3id.org/linkml/clinical-microschemas
+    is_a: ChildHumanBodyHeightRecord
+    slots:
+    - ClinicalMeasurementRecord_subject_identifier
+    - ClinicalMeasurementRecord_measurement_type
+    - method
+    - instrument
+    - reagent_kit
+    - calculated_from
+    - body_location
+    - body_position
+    - context
+    - collected_by
+    - data_type
+    - study_site
+    - absolute_time
+    - HumanBodyHeightRecord_measurement_value
+    - ChildHumanBodyHeightRecord_age_at_measurement
+    - ChildHumanBodyHeightRecord002_unit
+    slot_usage:
+      unit:
+        name: unit
+        equals_string: '[in_i]'
+    class_uri: cms:ChildHumanBodyHeightRecord002
   HumanBodyWeightRecord:
     name: HumanBodyWeightRecord
     definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanBodyWeightRecord
@@ -15742,7 +15844,7 @@ classes:
         slot_conditions:
           calculated_from:
             name: calculated_from
-            equals_expression: '{AdultHumanBodyWeightRecord} / {HumanBodyHeightRecord}^2'
+            equals_expression: '{AdultHumanBodyWeightRecord} / {AdultHumanBodyHeightRecord}^2'
   ChildBodyMassIndexRecord:
     name: ChildBodyMassIndexRecord
     definition_uri: https://w3id.org/linkml/clinical-microschemas/ChildBodyMassIndexRecord
@@ -15778,7 +15880,7 @@ classes:
         slot_conditions:
           calculated_from:
             name: calculated_from
-            equals_expression: '{ChildHumanBodyWeightRecord} / {HumanBodyHeightRecord}^2'
+            equals_expression: '{ChildHumanBodyWeightRecord} / {ChildHumanBodyHeightRecord}^2'
   HumanFvcRecord:
     name: HumanFvcRecord
     definition_uri: https://w3id.org/linkml/clinical-microschemas/HumanFvcRecord
@@ -26007,7 +26109,7 @@ classes:
     class_uri: cms:HumanWBCCountQuantity
 metamodel_version: 1.11.0
 source_file: bdc_variable_library.yaml
-source_file_date: '2026-11-30T16:25:17'
+source_file_date: '2026-11-30T21:01:50'
 source_file_size: 69357
-generation_date: '2026-11-30T16:25:29'
+generation_date: '2026-11-30T21:02:02'
 
