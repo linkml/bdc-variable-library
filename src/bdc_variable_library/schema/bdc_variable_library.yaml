@@ -194,7 +194,7 @@ classes:
       Height variable with metadata, measured in inches and collected using a
       wall-mounted stadiometer
     instantiates:
-      - HumanBodyHeightRecord002
+      - AdultHumanBodyHeightRecord002
       
   CompoundHeight001:
     is_a: CompoundVariable
@@ -202,7 +202,7 @@ classes:
       Height variable with metadata, measured in cm and collected using a
       wall-mounted stadiometer
     instantiates:
-      - HumanBodyHeightRecord001
+      - AdultHumanBodyHeightRecord001
   
   IntegratedHeight001:
     is_a: IntegratedVariable
