@@ -9343,6 +9343,48 @@ classes:
     - documentation_metadata
     - alert_value
     class_uri: bdc_variable_library:CompoundHeight001
+  ChildHeight001:
+    name: ChildHeight001
+    definition_uri: https://w3id.org/linkml/bdc-variable-library/ChildHeight001
+    instantiates:
+    - ChildHumanBodyHeightRecord001
+    description: Height variable with metadata for children, measured in cm
+    from_schema: https://w3id.org/linkml/bdc-variable-library
+    is_a: CompoundVariable
+    slots:
+    - id
+    - associated_study
+    - variable_description
+    - concept_type
+    - variable_label
+    - cde_id
+    - bdchm_type
+    - unit
+    - row_metadata
+    - documentation_metadata
+    - alert_value
+    class_uri: bdc_variable_library:ChildHeight001
+  ChildHeight002:
+    name: ChildHeight002
+    definition_uri: https://w3id.org/linkml/bdc-variable-library/ChildHeight002
+    instantiates:
+    - ChildHumanBodyHeightRecord002
+    description: Height variable with metadata for children, measured in inches
+    from_schema: https://w3id.org/linkml/bdc-variable-library
+    is_a: CompoundVariable
+    slots:
+    - id
+    - associated_study
+    - variable_description
+    - concept_type
+    - variable_label
+    - cde_id
+    - bdchm_type
+    - unit
+    - row_metadata
+    - documentation_metadata
+    - alert_value
+    class_uri: bdc_variable_library:ChildHeight002
   IntegratedHeight001:
     name: IntegratedHeight001
     definition_uri: https://w3id.org/linkml/bdc-variable-library/IntegratedHeight001
@@ -25965,7 +26007,7 @@ classes:
     class_uri: cms:HumanWBCCountQuantity
 metamodel_version: 1.11.0
 source_file: bdc_variable_library.yaml
-source_file_date: '2026-11-30T16:17:28'
-source_file_size: 68981
-generation_date: '2026-11-30T16:17:36'
+source_file_date: '2026-11-30T16:22:11'
+source_file_size: 69357
+generation_date: '2026-11-30T16:22:19'
 
